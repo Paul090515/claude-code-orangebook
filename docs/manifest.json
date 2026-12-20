@@ -1,0 +1,114 @@
+{
+  "version": "1.0",
+  "date": "2026-12-20",
+  "chapters": 20,
+  "coverIcon": "assets/orangebook.svg",
+  "contentsEntries": 20,
+  "hanCharacters": 11462,
+  "figures": 20,
+  "prompts": 23,
+  "sourceUrls": 35,
+  "htmlBytes": 265928,
+  "sections": [
+    {
+      "title": "安装和第一次登录",
+      "id": "task-1",
+      "file": "01.md"
+    },
+    {
+      "title": "打开正确的项目",
+      "id": "task-2",
+      "file": "02.md"
+    },
+    {
+      "title": "先让它写计划",
+      "id": "task-3",
+      "file": "03.md"
+    },
+    {
+      "title": "看懂权限请求",
+      "id": "task-4",
+      "file": "04.md"
+    },
+    {
+      "title": "继续上次的对话",
+      "id": "task-5",
+      "file": "05.md"
+    },
+    {
+      "title": "修好留座链接",
+      "id": "task-6",
+      "file": "06.md"
+    },
+    {
+      "title": "核对两场报名人数",
+      "id": "task-7",
+      "file": "07.md"
+    },
+    {
+      "title": "留给最后一位读者",
+      "id": "task-8",
+      "file": "08.md"
+    },
+    {
+      "title": "像审稿一样看代码",
+      "id": "task-9",
+      "file": "09.md"
+    },
+    {
+      "title": "发布书店网页",
+      "id": "task-10",
+      "file": "10.md"
+    },
+    {
+      "title": "在编辑器里改一个字",
+      "id": "task-11",
+      "file": "11.md"
+    },
+    {
+      "title": "写好 CLAUDE.md",
+      "id": "task-12",
+      "file": "12.md"
+    },
+    {
+      "title": "建立第一个 Skill",
+      "id": "task-13",
+      "file": "13.md"
+    },
+    {
+      "title": "连接插件与 MCP",
+      "id": "task-14",
+      "file": "14.md"
+    },
+    {
+      "title": "让 Hook 检查文件",
+      "id": "task-15",
+      "file": "15.md"
+    },
+    {
+      "title": "用工作树试第二版",
+      "id": "task-16",
+      "file": "16.md"
+    },
+    {
+      "title": "让子代理分工核查",
+      "id": "task-17",
+      "file": "17.md"
+    },
+    {
+      "title": "用一条命令做检查",
+      "id": "task-18",
+      "file": "18.md"
+    },
+    {
+      "title": "查看模型和用量",
+      "id": "task-19",
+      "file": "19.md"
+    },
+    {
+      "title": "排错与恢复文件",
+      "id": "task-20",
+      "file": "20.md"
+    }
+  ]
+}

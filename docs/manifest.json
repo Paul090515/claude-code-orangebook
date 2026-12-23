@@ -2,13 +2,13 @@
   "version": "1.0",
   "date": "2026-12-20",
   "chapters": 20,
-  "coverIcon": "assets/orangebook.svg",
+  "coverIcon": "assets/brand.svg",
   "contentsEntries": 20,
-  "hanCharacters": 11462,
+  "hanCharacters": 11464,
   "figures": 20,
   "prompts": 23,
   "sourceUrls": 35,
-  "htmlBytes": 265928,
+  "htmlBytes": 273129,
   "sections": [
     {
       "title": "安装和第一次登录",

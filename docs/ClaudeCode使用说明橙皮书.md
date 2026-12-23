@@ -1,5 +1,7 @@
 # Claude Code 使用说明橙皮书
 
+<img src="assets/brand.svg" alt="Claude Code 图标" width="88" height="88">
+
 初版 · 1.0 · 终端 · 编辑器 · 桌面端 · 2026 年 12 月 20 日核查
 
 ## 先让它改对一个字母
